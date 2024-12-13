@@ -34,5 +34,31 @@
 - process_maze_string()
     finds edges on the maze_buffer and opens them on the maze_array
 
-- check_adjacent()
+- check_adjacent() -> dict
+    checks if edges are open to adjacent nodes and returns as a dict of bools
+
+- get_node(vec) -> Node
+    Gets the node at vec from the maze_array
+
+- get_current_node -> Node
+    returns the node at the current coordiantes
+
+- get_adjacent_nodes() -> dict
+    gets the nodes adjacent to the current node
+
+- set_state(node, state)
+    sets the state of a node
+
+- set_left(node)
+    opens the left edge of a node
+
+- set top(node)
+    opens the top edge of a node
+
+- vec_to_index(vec)
+    returns the maze_string index of a specific point on the maze string
+
+- to_global_vec(vec)
+    converts a maze_string vector coordinate to a global vector coordinate
+
 
