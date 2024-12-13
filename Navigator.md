@@ -8,4 +8,4 @@
 ## Methods
 
 - wallfollow()
-    attempts to make left turns and rotates right when unable, marks deadends as blocked
+    attempts to make left turns and rotates right when unable
